@@ -37,3 +37,24 @@ passes the same checks as a local mod.
 
 Mods are data and sandboxed scripts only (see the main repository's mods/README.md); the game
 never runs native code from a mod.
+
+## community.json
+
+The Community tab's list of BTD6 community mods (BTD6's Content Browser, Mods). Written by the
+main repository's `tools/assets/index_community_mods.py --publish <this checkout>` from what its
+indexer read; never edited by hand.
+
+`community_version` 1, `updated` (UTC ISO-8601), `total` (the search's total hit count when it
+was indexed), `indexed`, `source`, then `mods`, most upvoted first, one entry per mod:
+
+| field | meaning |
+|---|---|
+| `id` | the mod's 7-letter BTD6 code (its content id: Add downloads it from Ninja Kiwi's CDN) |
+| `name` | the name BTD6 lists |
+| `author` | optional: the maker's display name, only when the listing itself carries it |
+| `created` | optional: when it was published (UTC ISO-8601) |
+| `game_version`, `mod_type` | optional: the BTD6 version it was made in; Gameplay / Cosmetic / Both |
+| `plays`, `upvotes` | BTD6's counts when it was last indexed |
+
+Public listing fields only: no account ids, sessions or other account data. The mods themselves
+are not stored here; the game downloads each from Ninja Kiwi's public CDN when a player adds it.
