@@ -1,0 +1,20 @@
+{
+ "chunk_size": 96,
+ "index": "mods",
+ "sorts": {
+  "newest": {
+   "chunks": 53,
+   "count": 5000
+  },
+  "plays": {
+   "chunks": 53,
+   "count": 5000
+  },
+  "upvotes": {
+   "chunks": 53,
+   "count": 5000
+  }
+ },
+ "total": 10000,
+ "updated": "2026-12-12T04:39:06Z"
+}
