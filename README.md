@@ -58,3 +58,15 @@ was indexed), `indexed`, `source`, then `mods`, most upvoted first, one entry pe
 
 Public listing fields only: no account ids, sessions or other account data. The mods themselves
 are not stored here; the game downloads each from Ninja Kiwi's public CDN when a player adds it.
+
+## Checks
+
+`.github/workflows/check.yml` runs `tools/check_catalogue.py` on every push and pull request and
+daily: index.json within the game's bounds, its images matching the files here, every release zip
+downloading with the listed size and SHA-256 and unpacking to a `mod.json` that passes the main
+repository's `tools/mod_check.py`, and the Community lists (this branch's `community.json`, the
+`community` branch's chunks) holding public listing fields only (chunk entries: `id`, `name`,
+`map` for challenges, `created`, `plays`, `upvotes`). Run it locally the same way:
+
+    python3 tools/check_catalogue.py zips --unpack /tmp/mods
+    python3 tools/check_catalogue.py community <checkout of the community branch>
