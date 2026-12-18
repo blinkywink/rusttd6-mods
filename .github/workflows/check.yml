@@ -1,0 +1,51 @@
+# Checks the catalogue the game's mod browser reads, the way the game reads it:
+# index.json is valid and in bounds, its images match the files here, every release zip downloads,
+# matches its size and SHA-256, unpacks inside its folder and has the listed mod.json, which then
+# passes the main repository's tools/mod_check.py; the Community lists (main's community.json and
+# the `community` branch) hold public listing fields only. Daily too, because a release asset or
+# the community branch can change without a commit here.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '41 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: The checker's own tests
+        run: python3 -m unittest discover -s tools/tests
+      - name: index.json and every release zip
+        run: python3 tools/check_catalogue.py zips --unpack "$RUNNER_TEMP/mods"
+      - uses: actions/checkout@v7
+        with:
+          repository: blinkywink/rrbtd6
+          path: rrbtd6
+          sparse-checkout: |
+            tools/mod_check.py
+            mods/mod.schema.json
+          sparse-checkout-cone-mode: false
+      - name: Each mod loads (the main repository's mod.json check)
+        run: python3 rrbtd6/tools/mod_check.py "$RUNNER_TEMP"/mods/*
+      - name: community.json
+        run: python3 tools/check_catalogue.py listing community.json
+      - uses: actions/checkout@v7
+        with:
+          ref: community
+          path: community-branch
+      - name: The community branch's lists
+        run: python3 tools/check_catalogue.py community community-branch
