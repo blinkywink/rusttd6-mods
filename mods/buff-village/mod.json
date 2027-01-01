@@ -5,10 +5,7 @@
  "version": "1.0.0",
  "author": "RustTD6",
  "icon": "icon.png",
- "gallery": [
-  "gallery/1.png",
-  "gallery/2.png"
- ],
+ "gallery": ["gallery/1.png", "gallery/2.png", "gallery/3.png"],
  "description": "A new village with one upgrade path. Each upgrade hands another group of the game's buffs to the towers in range, and the last one gives them all. Works in private co-op. Needs RustTD6 1.0 or newer.",
  "content": [
   {

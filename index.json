@@ -2,48 +2,18 @@
   "index_version": 1,
   "mods": [
     {
-      "id": "buff-village",
-      "name": "Buff Village",
-      "version": "1.0.0",
-      "api_version": 3,
-      "description": "A new village with one upgrade path. Each upgrade hands another group of the game's buffs to the towers in range, and the last one gives them all. Works in private co-op. Needs RustTD6 1.0 or newer.",
-      "author": "RustTD6",
-      "folder": "buff-village",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/buff-village-v1.0.0/buff-village-1.0.0.zip",
-      "size": 807454,
-      "sha256": "112bacf3929f9045bf8ef9afd1591ea9eae830ce0d09eb38ede149d82f623134",
-      "tags": [
-        "tower"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/icon.png",
-        "size": 33743,
-        "sha256": "abbffc7cb3e083438a036107c14df2a3549a2ea8caffb40a791d6ceba831385a"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/gallery/1.png",
-          "size": 381147,
-          "sha256": "7dd6e80075aedcdde031ae471d0b7361b1bc37d234e29e24173f9954db14692c"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/gallery/2.png",
-          "size": 387702,
-          "sha256": "11e83e007dcdfac9f35f45a4b6785c31fcaf7bd548ee08503dec61edea03affd"
-        }
-      ]
-    },
-    {
       "id": "ultimate-crosspathing",
-      "name": "Ultimate Crosspathing",
+      "name": "Another Crosspath Mod",
       "version": "2.3.0",
       "api_version": 1,
-      "description": "Towers can take upgrades on all three paths, up to 5-5-5, and combine what the paths do, after doombubbles' BTD6 mod. Upgrades keep their prices. Works in private co-op. Needs RustTD6 0.876 or newer.",
-      "author": "RustTD6 (after doombubbles)",
+      "description": "Towers can take upgrades on all three paths, up to 5-5-5.",
+      "author": "RustTD6",
+      "needs": "0.876",
+      "coop": true,
       "folder": "ultimate-crosspathing",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/ultimate-crosspathing-v2.3.0/ultimate-crosspathing-2.3.0.zip",
-      "size": 807912,
-      "sha256": "cfce4f574d94ff590613753bfa1132f11dd51b1410eb471362fc280e32ac8ae9",
+      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/another-crosspath-mod-v2.3.0/another-crosspath-mod-2.3.0.zip",
+      "size": 981928,
+      "sha256": "345437e0e04ffc433f854e9029fc6744c4af8f39d05121c810842ca5b8087009",
       "tags": [
         "towers"
       ],
@@ -55,27 +25,35 @@
       "gallery": [
         {
           "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultimate-crosspathing/gallery/1.png",
-          "size": 389619,
-          "sha256": "d6c2f482db8fc65b9244febd7895bd57e56ff00ddb8cbf78eac6eb9382eb9332"
+          "size": 162605,
+          "sha256": "943d78add31be661643076442f73390763e8930e4003ce5f2f342ab576cbe114"
         },
         {
           "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultimate-crosspathing/gallery/2.png",
-          "size": 380696,
-          "sha256": "8c90b060294c853b6cc25e5e48b6cd45c31e5059cfe943feceaa7fdebc12cec9"
+          "size": 389613,
+          "sha256": "ba33519913d99a71a87fffb7c4af8e482e91b2165a9bcc84abcb212ca7eb93a7"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultimate-crosspathing/gallery/3.png",
+          "size": 380699,
+          "sha256": "6562a2271fb08e081cd977339d7a57e0d2a690d7475a8b8216dfb48f4e499f55"
         }
-      ]
+      ],
+      "credit": "Inspired by doombubbles' crosspathing mod for BTD6."
     },
     {
       "id": "practice-start",
       "name": "Practice Start",
       "version": "1.0.0",
       "api_version": 1,
-      "description": "Choose how much cash and how many lives a new Sandbox starts with. Single player only. Needs RustTD6 0.876 or newer.",
+      "description": "Choose how much cash and how many lives a new Sandbox starts with.",
       "author": "RustTD6",
+      "needs": "0.876",
+      "coop": false,
       "folder": "practice-start",
       "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/practice-start-v1.0.0/practice-start-1.0.0.zip",
-      "size": 995660,
-      "sha256": "e5d22f2bc1857731bf6a2408f7670be0f7d35c29383fe1fcb18a6caeb475d9f5",
+      "size": 1078193,
+      "sha256": "b274906453d2a0a163accb1008101eb9f6ec57530e57e71159100b9939031b7a",
       "tags": [
         "sandbox"
       ],
@@ -87,173 +65,18 @@
       "gallery": [
         {
           "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/gallery/1.png",
-          "size": 499706,
-          "sha256": "a8274851ca2f1a14421e89cc95471d3a8c703afd014f8a64f824ee062d18eb82"
+          "size": 82558,
+          "sha256": "3d1d7b744be2de8ef1b7d9d02d165820774acd00af6cd2e392d08e884a61bff1"
         },
         {
           "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/gallery/2.png",
-          "size": 455286,
-          "sha256": "efe56b8525466230b34a9f580294e7bd8e9d0e8e476ba886b01ee9f68a09caef"
-        }
-      ]
-    },
-    {
-      "id": "bottomless-graveyard",
-      "name": "Bottomless Graveyard",
-      "version": "1.0.0",
-      "api_version": 3,
-      "description": "The Necromancer's graveyard holds and sends out as much as you fill it with, and its damage keeps growing. Works in private co-op. Needs RustTD6 1.0 or newer.",
-      "author": "RustTD6",
-      "folder": "bottomless-graveyard",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/bottomless-graveyard-v1.0.0/bottomless-graveyard-1.0.0.zip",
-      "size": 773709,
-      "sha256": "6129c7bf16a51f722178e4b6ca56e110ade301b2d81a6ccfd9f351d4a86af7ba",
-      "tags": [
-        "no limits"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/icon.png",
-        "size": 31367,
-        "sha256": "e88da3fbdd59fa53d2606fc3e8d410c67022abee29b03a2015b4dc7969a52e50"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/gallery/1.png",
-          "size": 373723,
-          "sha256": "ada5fc59c926b59c86fcfcae9cc5bbea4fc4ad3bf7f891f3ecb62666a5d1da6a"
+          "size": 499700,
+          "sha256": "2cb6aa15b21ac92b9223bbd9ef00c50a5854dc6cda26611d59abb784fd215b7e"
         },
         {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/gallery/2.png",
-          "size": 368522,
-          "sha256": "f79f2f92d3b32bdd2843237941503ef4cf03736c868c0f2c273af3f977a257a1"
-        }
-      ]
-    },
-    {
-      "id": "lasting-brews",
-      "name": "Lasting Brews",
-      "version": "1.0.0",
-      "api_version": 3,
-      "description": "Every Alchemist brew thrown at a tower stays for good and adds to the ones before, up to 100. Works in private co-op. Needs RustTD6 1.0 or newer.",
-      "author": "RustTD6",
-      "folder": "lasting-brews",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/lasting-brews-v1.0.0/lasting-brews-1.0.0.zip",
-      "size": 781724,
-      "sha256": "f25417d273ab268c7f1c576d778ff0105088cb8845d41bf15e096be5b0fdb744",
-      "tags": [
-        "no limits"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/icon.png",
-        "size": 29968,
-        "sha256": "b258d984a3e3a864164530bd26831e14959b249414b5e53d9e2893f47eeca191"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/gallery/1.png",
-          "size": 375595,
-          "sha256": "22cd839246baca6244d48230faf82da5ee8e339d12debd19860c5214a8087883"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/gallery/2.png",
-          "size": 376164,
-          "sha256": "31f1348a2478f929d4e4003e5551f0aaccb11536d7c9f1cea11aba411eded027"
-        }
-      ]
-    },
-    {
-      "id": "monster-beasts",
-      "name": "Monster Beasts",
-      "version": "1.0.0",
-      "api_version": 3,
-      "description": "Beast Handlers can keep merging past full power, and the beast keeps growing. Works in private co-op. Needs RustTD6 1.0 or newer.",
-      "author": "RustTD6",
-      "folder": "monster-beasts",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/monster-beasts-v1.0.0/monster-beasts-1.0.0.zip",
-      "size": 785210,
-      "sha256": "b22b6b2b70738eff2abae01ba7c197ee53e8fb5b3a3b18add0f2e8a5a9877f54",
-      "tags": [
-        "no limits"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/icon.png",
-        "size": 36617,
-        "sha256": "885e8b4d9ce9f6a175d985f3815e269f4cc67f820b4ab24d3ceae5ec6000765f"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/gallery/1.png",
-          "size": 376121,
-          "sha256": "c68b3f335fb03460a447003ee283141bc3643fd1483795f91b303a208c07ef35"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/gallery/2.png",
-          "size": 372662,
-          "sha256": "139617fd3b59e0d72375f0d6734c8c971bc6038b90013d5ab41b3ef283178fc3"
-        }
-      ]
-    },
-    {
-      "id": "stacking-villages",
-      "name": "Stacking Villages",
-      "version": "1.0.0",
-      "api_version": 3,
-      "description": "The same buff from several Monkey Villages adds up. Works in private co-op. Needs RustTD6 1.0 or newer.",
-      "author": "RustTD6",
-      "folder": "stacking-villages",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/stacking-villages-v1.0.0/stacking-villages-1.0.0.zip",
-      "size": 782981,
-      "sha256": "c51abc75eb3236656e1670e864ed658181e87428c87f6f6ed47a8c850b32fe91",
-      "tags": [
-        "no limits"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/icon.png",
-        "size": 30857,
-        "sha256": "31247efd03e32189d61d772cdd8b71634cb4b1d984f28166c14e5388307110e6"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/gallery/1.png",
-          "size": 377596,
-          "sha256": "3cc2a91da281f574c0be8bb52147de7faab1529e57d8ae0a2b4061a7e4e1940b"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/gallery/2.png",
-          "size": 374481,
-          "sha256": "4cdd47b46472bfd719d1a895b0c4ee8c884b278b3bd01347b2ec3269ae08d546"
-        }
-      ]
-    },
-    {
-      "id": "ultraboost-100",
-      "name": "Ultraboost x100",
-      "version": "1.0.0",
-      "api_version": 3,
-      "description": "An Engineer's Ultraboost stacks up to 100 times on a tower instead of 10. Works in private co-op. Needs RustTD6 1.0 or newer.",
-      "author": "RustTD6",
-      "folder": "ultraboost-100",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/ultraboost-100-v1.0.0/ultraboost-100-1.0.0.zip",
-      "size": 799045,
-      "sha256": "1efdfe09154b062aafe9990ba9bcab011bc91da91a9b90b23bd3d1fe1ec814ca",
-      "tags": [
-        "no limits"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/icon.png",
-        "size": 34918,
-        "sha256": "015215a667cc0ee695a050a8185feddc18125b7704e18baf3886386e0f1c0c7f"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/gallery/1.png",
-          "size": 386966,
-          "sha256": "d7b132430da5ea647e50cfd334bba7c0adfbe2cb4ccc66081b7da4f851cedd35"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/gallery/2.png",
-          "size": 377138,
-          "sha256": "72249e972a95e0b2ec35d515bd2d3ca8548f66add980af623d304435b58a7b4e"
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/gallery/3.png",
+          "size": 455290,
+          "sha256": "676a54fb13a2780b5fc3c7284e121777556aae65e2169e39c70abd0647a7a22e"
         }
       ]
     },
@@ -262,12 +85,14 @@
       "name": "Night Theme",
       "version": "1.0.0",
       "api_version": 2,
-      "description": "A cool night-blue look for the map and everything on it. Changes nothing about how the game plays. Works in private co-op. Needs RustTD6 0.876 or newer.",
+      "description": "A night blue look for the map and everything on it. The game plays the same.",
       "author": "RustTD6",
+      "needs": "0.876",
+      "coop": true,
       "folder": "night-theme",
       "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/night-theme-v1.0.0/night-theme-1.0.0.zip",
-      "size": 875393,
-      "sha256": "55c38991b300ed2c6409378f1a1761e4d1997a268a58a8a0e41777b951462c0f",
+      "size": 1251128,
+      "sha256": "f2385d2a798859eb733021c0a8943ce2c28a5b775f46d38ae38e7686a6bdb011",
       "tags": [
         "visual"
       ],
@@ -279,13 +104,18 @@
       "gallery": [
         {
           "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/night-theme/gallery/1.png",
-          "size": 432035,
-          "sha256": "ff3851c6e146250240dd136d5f6595f8ffac1ea962dfb8e361c4ef9861d7c831"
+          "size": 376184,
+          "sha256": "57ac60da8243da2a9d038663a023cab9f047d92b814046c5f7238ebec75b1ab1"
         },
         {
           "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/night-theme/gallery/2.png",
-          "size": 404140,
-          "sha256": "2999dfe5e8e59e56588ecb54819d0f31865f9e7c71a6e08f5f1f69f6a0e8c57d"
+          "size": 432034,
+          "sha256": "58da612607455fed3bc08acad9773dd620ebccdcc8e2c60c25026b20c82a182f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/night-theme/gallery/3.png",
+          "size": 404137,
+          "sha256": "d973d24a7681959ce91af22fc8b62d96ebceda01805a44ffe99cf19bd7e4867b"
         }
       ]
     }

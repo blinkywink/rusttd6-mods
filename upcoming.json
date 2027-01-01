@@ -1,0 +1,252 @@
+{
+  "index_version": 1,
+  "mods": [
+    {
+      "id": "army-war",
+      "name": "Too Many Monkeys",
+      "version": "1.0.0",
+      "api_version": 2,
+      "description": "Buy whole squads of monkeys and fight a zoomed out war against bloon armies on much larger maps.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "army-war",
+      "tags": [
+        "game mode"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/army-war/icon.png",
+        "size": 43631,
+        "sha256": "b1dc4df636289b578b7118c86d401837e07eaf5a39179a120fb01a4cc37bdac0"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/army-war/gallery/1.png",
+          "size": 498707,
+          "sha256": "adb1e16aa9592e4aa66f80ec2f852fa3fd1f3820bf70c3bf18ac9b9f070fd56a"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/army-war/gallery/2.png",
+          "size": 501754,
+          "sha256": "22176e97781c4617cea66beeaa503a9786f07b3c7c159490496418de1f8a8397"
+        }
+      ]
+    },
+    {
+      "id": "buff-village",
+      "name": "Buff Village",
+      "version": "1.0.0",
+      "api_version": 3,
+      "description": "A new Village that gives the towers around it more of the game's buffs with every upgrade, up to all of them.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "buff-village",
+      "tags": [
+        "tower"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/icon.png",
+        "size": 33743,
+        "sha256": "abbffc7cb3e083438a036107c14df2a3549a2ea8caffb40a791d6ceba831385a"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/gallery/1.png",
+          "size": 169759,
+          "sha256": "1916e0671de782df29e7fa87b7001997cf77c36546e0cb67d0d7e9080e4611e3"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/gallery/2.png",
+          "size": 381150,
+          "sha256": "5407bff352477f4e2960ce89060910ca44706880ac26ac8189945523c4079d45"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/buff-village/gallery/3.png",
+          "size": 387706,
+          "sha256": "f3219da4e33f6b7ed2324d6c25aee8e0b1a61c670c2d18937f9cba7870db187f"
+        }
+      ]
+    },
+    {
+      "id": "bottomless-graveyard",
+      "name": "Bottomless Graveyard",
+      "version": "1.0.0",
+      "api_version": 3,
+      "description": "The Necromancer's graveyard holds as much as you fill it with, and its damage keeps growing.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "bottomless-graveyard",
+      "tags": [
+        "no limits"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/icon.png",
+        "size": 31367,
+        "sha256": "e88da3fbdd59fa53d2606fc3e8d410c67022abee29b03a2015b4dc7969a52e50"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/gallery/1.png",
+          "size": 221900,
+          "sha256": "e0c56143d8c127a3bf7687d99c7a9461030060cf9bf0fcd82d66705b9586d259"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/gallery/2.png",
+          "size": 373723,
+          "sha256": "dacf6d7abe2f8a7d98b8932b95b4f7c981ce496361a11c5668b0ea49c219bde0"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/bottomless-graveyard/gallery/3.png",
+          "size": 368523,
+          "sha256": "36678f6f964d73b2d4dbcacea921ae5b2af83883c7716bdf6880f39b118a9667"
+        }
+      ]
+    },
+    {
+      "id": "lasting-brews",
+      "name": "Lasting Brews",
+      "version": "1.0.0",
+      "api_version": 3,
+      "description": "Every Alchemist brew on a tower stays for good and stacks, up to 100 times.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "lasting-brews",
+      "tags": [
+        "no limits"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/icon.png",
+        "size": 29968,
+        "sha256": "b258d984a3e3a864164530bd26831e14959b249414b5e53d9e2893f47eeca191"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/gallery/1.png",
+          "size": 195209,
+          "sha256": "5ba74a932a5dde5402060e0b3c8045d843bc40e28f72a0b992dcd0d5e5861dea"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/gallery/2.png",
+          "size": 241950,
+          "sha256": "9d994369934c48314e7d76d1cd78776c0d00c31b6841e15a0defc48ce4930259"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/lasting-brews/gallery/3.png",
+          "size": 376160,
+          "sha256": "069cb76599b48a37b3731261e7641b625fc4753afc18e94d2a0a6afdf8d43020"
+        }
+      ]
+    },
+    {
+      "id": "monster-beasts",
+      "name": "Monster Beasts",
+      "version": "1.0.0",
+      "api_version": 3,
+      "description": "Beast Handlers can keep merging past full power, and the beast keeps growing.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "monster-beasts",
+      "tags": [
+        "no limits"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/icon.png",
+        "size": 36617,
+        "sha256": "885e8b4d9ce9f6a175d985f3815e269f4cc67f820b4ab24d3ceae5ec6000765f"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/gallery/1.png",
+          "size": 440055,
+          "sha256": "e1eea8275b36ad39b4594a10d2f0f3bff77ea4804947c246df11fb7b1ebeddfd"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/gallery/2.png",
+          "size": 376119,
+          "sha256": "66fc4df39567648bc5b0ef9bc106d737f51f15a084bb1834988d0a8556678b43"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/monster-beasts/gallery/3.png",
+          "size": 372662,
+          "sha256": "ae0f38c211954967457290638750b47027d941b36b2c34ef14b9dc6385639403"
+        }
+      ]
+    },
+    {
+      "id": "stacking-villages",
+      "name": "Stacking Villages",
+      "version": "1.0.0",
+      "api_version": 3,
+      "description": "The same buff from several Monkey Villages adds up.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "stacking-villages",
+      "tags": [
+        "no limits"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/icon.png",
+        "size": 30857,
+        "sha256": "31247efd03e32189d61d772cdd8b71634cb4b1d984f28166c14e5388307110e6"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/gallery/1.png",
+          "size": 146000,
+          "sha256": "e991e6f4a157a44b4e128454e4c5b9352b8330beaacbd37220a039fba7f543ae"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/gallery/2.png",
+          "size": 377596,
+          "sha256": "4f6e1562b14e56cb3d1e6b284ed7fbebfd4c0d24a479da21ea1164065554d0fd"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/stacking-villages/gallery/3.png",
+          "size": 374479,
+          "sha256": "07fdfe0cf1bb62b44aa7959f3498e7da71c79b43eabaf34a9fe58b85b9653ea7"
+        }
+      ]
+    },
+    {
+      "id": "ultraboost-100",
+      "name": "Ultraboost x100",
+      "version": "1.0.0",
+      "api_version": 3,
+      "description": "Ultraboost from Engineers stacks up to 100 times on a tower instead of 10.",
+      "author": "RustTD6",
+      "needs": "1.0",
+      "coop": true,
+      "folder": "ultraboost-100",
+      "tags": [
+        "no limits"
+      ],
+      "icon": {
+        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/icon.png",
+        "size": 34918,
+        "sha256": "015215a667cc0ee695a050a8185feddc18125b7704e18baf3886386e0f1c0c7f"
+      },
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/gallery/1.png",
+          "size": 136395,
+          "sha256": "55b20a1c7b090d2b0796ce4ebdbae99df13d6616de071ebfa83b92e6900833d0"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/gallery/2.png",
+          "size": 386967,
+          "sha256": "05c7738dc2d37461fcb135adeae434392e1573e27868197e1df87d7b3d429f47"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/ultraboost-100/gallery/3.png",
+          "size": 377135,
+          "sha256": "b6e04880ffd567db4cd7f2308c272caa737fac8c4888b97ae259858ddecff8b9"
+        }
+      ]
+    }
+  ]
+}

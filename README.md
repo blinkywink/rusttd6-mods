@@ -16,12 +16,32 @@ here under `mods/<id>/`, and its download is a zip on this repository's Releases
 | `download` | the zip's URL (a Release asset) |
 | `size`, `sha256` | the zip's byte size and SHA-256; the game refuses a download that differs |
 | `tags` | optional labels |
+| `credit` | optional: whose work the mod follows, for the website |
+| `needs` | optional: the oldest RustTD6 version it runs on, for the website |
+| `coop` | optional: whether it works in private co-op, for the website |
 | `icon` | optional: the mod's icon, `{url, size, sha256}` (a PNG in this repo, at most 512 x 512 and 4 MiB) |
 | `gallery` | optional: up to 8 screenshots, each `{url, size, sha256}` (PNGs in this repo, at most 2048 x 2048 and 4 MiB); the game fetches them when a mod's page is opened |
 
 Every URL is https on github.com, raw.githubusercontent.com or objects.githubusercontent.com.
 The game checks every download's size and SHA-256 against the index and caches images it
 verified; an entry with anything out of bounds, or for another mod API, isn't listed.
+
+## Licences and credits
+
+**Another Crosspath Mod** is under GPL-3.0 (see `mods/ultimate-crosspathing/LICENSE`), based on
+[doombubbles' Ultimate Crosspathing](https://github.com/doombubbles/ultimate-crosspathing). The other
+mods keep the repository's licence. Its id and folder stay `ultimate-crosspathing`, which saved
+settings hang on; its zip and Release are named `another-crosspath-mod`.
+
+## upcoming.json
+
+Mods that come with a later RustTD6. The game doesn't read this file; the website shows them as
+"Coming with ..." with no download. Same shape as index.json, without `download`, `size` and
+`sha256`.
+
+When that RustTD6 is out: make each mod's Release, move its entry to index.json and add
+`download`, `size` and `sha256`. An entry stays here until then: RustTD6 0.876 would offer an
+`api_version` 2 mod that needs a newer game, and it would not work.
 
 ## Adding or updating a mod
 

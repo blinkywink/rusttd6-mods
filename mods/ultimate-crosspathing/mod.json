@@ -1,10 +1,10 @@
 {
  "api_version": 1,
  "id": "ultimate-crosspathing",
- "name": "Ultimate Crosspathing",
+ "name": "Another Crosspath Mod",
  "version": "2.3.0",
- "description": "Towers can take upgrades on all three paths, up to 5-5-5, and combine what the paths do, after doombubbles' BTD6 mod. Upgrades keep their prices. Works in private co-op. Needs RustTD6 0.876 or newer.",
- "author": "RustTD6 (after doombubbles)",
+ "description": "Towers can take upgrades on all three paths, up to 5-5-5. Upgrades keep their prices. Inspired by doombubbles' crosspathing mod for BTD6.",
+ "author": "RustTD6",
  "accent": "purple",
  "settings": {
   "scrap_mode": {
@@ -1705,8 +1705,5 @@
   }
  ],
  "icon": "icon.png",
- "gallery": [
-  "gallery/1.png",
-  "gallery/2.png"
- ]
+ "gallery": ["gallery/1.png", "gallery/2.png", "gallery/3.png"]
 }
