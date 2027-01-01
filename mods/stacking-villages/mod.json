@@ -1,0 +1,21 @@
+{
+ "api_version": 3,
+ "id": "stacking-villages",
+ "name": "Stacking Villages",
+ "version": "1.0.0",
+ "author": "RustTD6",
+ "description": "The same buff from several Monkey Villages adds up. Works in private co-op. Needs RustTD6 1.0 or newer.",
+ "icon": "icon.png",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ],
+ "content": [
+  {
+   "op": "raise",
+   "tower": "MonkeyVillage",
+   "field": "stacks",
+   "to": 100
+  }
+ ]
+}

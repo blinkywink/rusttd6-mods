@@ -1,0 +1,29 @@
+{
+ "api_version": 3,
+ "id": "ultraboost-100",
+ "name": "Ultraboost x100",
+ "version": "1.0.0",
+ "author": "RustTD6",
+ "description": "An Engineer's Ultraboost stacks up to 100 times on a tower instead of 10. Works in private co-op. Needs RustTD6 1.0 or newer.",
+ "icon": "icon.png",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ],
+ "content": [
+  {
+   "op": "raise",
+   "tower": "EngineerMonkey",
+   "field": "max_stacks",
+   "to": 100,
+   "has": "village_range"
+  },
+  {
+   "op": "raise",
+   "tower": "EngineerMonkey",
+   "field": "buff_max",
+   "to": 100,
+   "has": "max_stacks"
+  }
+ ]
+}

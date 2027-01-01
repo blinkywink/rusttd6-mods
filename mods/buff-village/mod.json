@@ -1,0 +1,6025 @@
+{
+ "api_version": 3,
+ "id": "buff-village",
+ "name": "Buff Village",
+ "version": "1.0.0",
+ "author": "RustTD6",
+ "icon": "icon.png",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ],
+ "description": "A new village with one upgrade path. Each upgrade hands another group of the game's buffs to the towers in range, and the last one gives them all. Works in private co-op. Needs RustTD6 1.0 or newer.",
+ "content": [
+  {
+   "op": "tower",
+   "id": "BuffVillage",
+   "base": "MonkeyVillage"
+  },
+  {
+   "op": "shop",
+   "tower": "BuffVillage",
+   "after": "MonkeyVillage"
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "remove",
+   "path": "/tower_tiers/BuffVillage/upgrades",
+   "index": 5
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports",
+   "value": [
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "SharpeningStone",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    }
+   ]
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/0"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/1"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/2"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/2/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/3"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/3/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/4"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/4/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/5"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/6"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/7"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/8"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/400/supports/7",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/9"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/500/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/10"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/300/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/11"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/11",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/12"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/10",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/13"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/200/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/14"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/15"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/16"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/17"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/6",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/18"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Rosalia/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/19"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/20"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/20/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/21"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/21/add",
+   "value": 9.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/002/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/22"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/22/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/22/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/22/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/23"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/000/supports/23/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports",
+   "value": [
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "SharpeningStone",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    }
+   ]
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/0"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/1"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/2"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/2/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/3"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/3/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/4"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/4/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/5"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/6"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/7"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/8"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/400/supports/7",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/9"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/500/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/10"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/300/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/11"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/11",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/12"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/10",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/13"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/200/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/14"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/15"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/16"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/17"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/6",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/18"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Rosalia/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/19"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/20"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/20/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/21"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/21/add",
+   "value": 9.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/002/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/22"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/22/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/22/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/22/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/23"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/23/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/EnergisingTotem/tiers/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/25"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/26"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/27"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/27/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/28"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/28/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/200/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/29"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/33/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/30"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/BoomerangMonkey/paragon/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/31"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/31/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/32"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/33"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/33/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/33/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/34"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/34/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/34/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SniperMonkey/tiers/050/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/35"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/35/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/36"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/1800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/37"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/37/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Druid/tiers/004/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/38"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/38/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/100/supports/38/add",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports",
+   "value": [
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "SharpeningStone",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    }
+   ]
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/0"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/1"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/2"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/2/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/3"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/3/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/4"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/4/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/5"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/6"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/7"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/8"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/400/supports/7",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/9"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/500/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/10"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/300/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/11"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/11",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/12"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/10",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/13"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/200/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/14"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/15"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/16"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/17"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/6",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/18"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Rosalia/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/19"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/20"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/20/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/21"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/21/add",
+   "value": 9.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/002/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/22"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/22/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/22/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/22/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/23"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/23/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/EnergisingTotem/tiers/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/25"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/26"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/27"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/27/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/28"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/28/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/200/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/29"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/33/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/30"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/BoomerangMonkey/paragon/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/31"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/31/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/32"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/33"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/33/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/33/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/34"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/34/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/34/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SniperMonkey/tiers/050/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/35"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/35/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/36"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/1800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/37"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/37/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Druid/tiers/004/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/38"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/38/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/38/add",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/500/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/39"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/39/radius",
+   "value": null
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Etienne/tiers/800/attacks/1/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/40"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/40/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/41"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/200/supports/42"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports",
+   "value": [
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "SharpeningStone",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "damage",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "BuffVillage:Brew",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 3.0,
+     "id": "BuffVillage:Brew:pierce",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.85,
+     "add": 0.0,
+     "id": "BuffVillage:Brew:rate",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.15,
+     "add": 0.0,
+     "id": "BuffVillage:Brew:range",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "range_life": true
+    },
+    {
+     "kind": "damage",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "BuffVillage:Pickles",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.75,
+     "add": 0.0,
+     "id": "BuffVillage:Pickles:rate",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "tag_damage",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:Acid:ceramic",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "tag_mod": {
+      "tag": "Ceramic",
+      "mult": 1.0,
+      "add": 1.0,
+      "all": false
+     }
+    },
+    {
+     "kind": "tag_damage",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:Acid:moab",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "tag_mod": {
+      "tag": "Moabs",
+      "mult": 1.0,
+      "add": 1.0,
+      "all": false
+     }
+    }
+   ]
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/0"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/1"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/2"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/2/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/3"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/3/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/4"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/4/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/5"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/6"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/7"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/8"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/400/supports/7",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/9"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/500/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/10"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/300/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/11"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/11",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/12"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/10",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/13"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/200/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/14"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/15"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/16"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/17"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/6",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/18"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Rosalia/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/19"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/20"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/20/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/21"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/21/add",
+   "value": 9.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/002/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/22"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/22/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/22/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/22/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/23"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/23/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/EnergisingTotem/tiers/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/25"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/26"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/27"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/27/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/28"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/28/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/200/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/29"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/33/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/30"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/BoomerangMonkey/paragon/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/31"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/31/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/32"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/33"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/33/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/33/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/34"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/34/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/34/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SniperMonkey/tiers/050/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/35"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/35/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/36"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/1800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/37"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/37/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Druid/tiers/004/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/38"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/38/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/38/add",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/500/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/39"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/39/radius",
+   "value": null
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Etienne/tiers/800/attacks/1/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/40"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/40/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/41"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/42"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/tiers/050/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/43"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/43/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/43/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/43/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/abilities/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/44"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/44/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/44/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/35/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/45"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Gwendolin/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/46"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/46/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/tiers/005/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/47"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/47/self",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/tiers/005/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/48"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/300/supports/48/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports",
+   "value": [
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "SharpeningStone",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "damage",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "BuffVillage:Brew",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 3.0,
+     "id": "BuffVillage:Brew:pierce",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.85,
+     "add": 0.0,
+     "id": "BuffVillage:Brew:rate",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.15,
+     "add": 0.0,
+     "id": "BuffVillage:Brew:range",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "range_life": true
+    },
+    {
+     "kind": "damage",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "BuffVillage:Pickles",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.75,
+     "add": 0.0,
+     "id": "BuffVillage:Pickles:rate",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "tag_damage",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:Acid:ceramic",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "tag_mod": {
+      "tag": "Ceramic",
+      "mult": 1.0,
+      "add": 1.0,
+      "all": false
+     }
+    },
+    {
+     "kind": "tag_damage",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:Acid:moab",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "tag_mod": {
+      "tag": "Moabs",
+      "mult": 1.0,
+      "add": 1.0,
+      "all": false
+     }
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.6,
+     "add": 0.0,
+     "id": "BuffVillage:Ultraboost",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    }
+   ]
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/0"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/1"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/2"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/2/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/3"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/3/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/4"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/4/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/5"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/6"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/7"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/8"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/400/supports/7",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/9"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/500/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/10"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/300/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/11"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/11",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/12"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/10",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/13"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/200/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/14"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/15"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/16"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/17"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/6",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/18"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Rosalia/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/19"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/20"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/20/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/21"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/21/add",
+   "value": 9.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/002/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/22"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/22/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/22/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/22/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/23"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/23/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/EnergisingTotem/tiers/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/25"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/26"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/27"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/27/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/28"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/28/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/200/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/29"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/33/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/30"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/BoomerangMonkey/paragon/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/31"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/31/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/32"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/33"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/33/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/33/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/34"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/34/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/34/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SniperMonkey/tiers/050/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/35"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/35/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/36"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/1800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/37"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/37/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Druid/tiers/004/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/38"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/38/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/38/add",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/500/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/39"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/39/radius",
+   "value": null
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Etienne/tiers/800/attacks/1/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/40"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/40/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/41"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/42"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/tiers/050/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/43"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/43/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/43/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/43/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/abilities/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/44"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/44/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/44/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/35/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/45"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Gwendolin/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/46"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/46/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/tiers/005/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/47"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/47/self",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/tiers/005/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/48"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/48/self",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/000/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/57"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/57/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/57/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/001/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/58"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/58/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/58/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/020/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/59"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/59/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/59/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/003/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/60"
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/003/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/61"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/61/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/300/abilities/0/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/62"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/62/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/300/abilities/0/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/63"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/63/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/300/abilities/0/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/64"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/64/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/200/abilities/0/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/65"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/65/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/100/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/66"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/66/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/040/abilities/0/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/67"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/67/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/67/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/040/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/68"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/68/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/IceMonkey/tiers/050/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/69"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/69/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/69/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/69/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/050/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/70"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/70/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/70/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/70/instant",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/PatFusty/tiers/1400/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/71"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/71/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/71/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/1600/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/72"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/72/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/72/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/1400/abilities/0/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/73"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/73/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/73/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/500/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/74"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/74/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/74/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/040/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/75"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/75/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/75/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/DanDMonke/tiers/1000/abilities/2/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/76"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/76/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/76/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/76/instant",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/DanDMonke/tiers/1000/abilities/2/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/77"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/77/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/77/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/400/supports/77/instant",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports",
+   "value": [
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "SharpeningStone",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "damage",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "BuffVillage:Brew",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "pierce",
+     "mult": 0.0,
+     "add": 3.0,
+     "id": "BuffVillage:Brew:pierce",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.85,
+     "add": 0.0,
+     "id": "BuffVillage:Brew:rate",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.15,
+     "add": 0.0,
+     "id": "BuffVillage:Brew:range",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "range_life": true
+    },
+    {
+     "kind": "damage",
+     "mult": 0.0,
+     "add": 1.0,
+     "id": "BuffVillage:Pickles",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.75,
+     "add": 0.0,
+     "id": "BuffVillage:Pickles:rate",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "tag_damage",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:Acid:ceramic",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "tag_mod": {
+      "tag": "Ceramic",
+      "mult": 1.0,
+      "add": 1.0,
+      "all": false
+     }
+    },
+    {
+     "kind": "tag_damage",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:Acid:moab",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1,
+     "tag_mod": {
+      "tag": "Moabs",
+      "mult": 1.0,
+      "add": 1.0,
+      "all": false
+     }
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "rate",
+     "mult": 0.6,
+     "add": 0.0,
+     "id": "BuffVillage:Ultraboost",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    },
+    {
+     "kind": "range",
+     "mult": 0.0,
+     "add": 0.0,
+     "id": "BuffVillage:slot",
+     "global": false,
+     "radius": null,
+     "self": false,
+     "stacks": 1
+    }
+   ]
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/0"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/005/pets/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/1"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/2"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/2/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/3"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/3/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/4"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/4/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/5"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/6"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/7"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/8"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/400/supports/7",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/9"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/500/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/10"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/300/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/11"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/11",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/12"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/1100/supports/10",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/13"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/200/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/14"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/31/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/15"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/16"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/17"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/6",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/18"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Rosalia/tiers/400/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/19"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Silas/tiers/800/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/20"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/20/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/21"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/21/add",
+   "value": 9.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Mermonkey/tiers/002/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/22"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/22/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/22/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/22/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/23"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/23/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/EnergisingTotem/tiers/tiers/000/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/25"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/26"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/27"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/27/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/ObynGreenfoot/tiers/900/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/28"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/28/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/200/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/29"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/33/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/30"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/BoomerangMonkey/paragon/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/31"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/31/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/700/abilities/1/activate/0/attacks/0/weapons/0/projectile/create_tower/0/tier/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/32"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/33"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/33/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/33/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/paragon/tier/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/34"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/34/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/34/mult",
+   "value": 0.18869339762280138
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SniperMonkey/tiers/050/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/35"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/35/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/36"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/1800/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/37"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/37/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Druid/tiers/004/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/38"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/38/mult",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/38/add",
+   "value": 0.7500000298023224
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/500/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/39"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/39/radius",
+   "value": null
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Etienne/tiers/800/attacks/1/weapons/0/projectile/create_tower/0/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/40"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/40/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/41"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/030/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/42"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/NinjaMonkey/tiers/050/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/43"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/43/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/43/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/43/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/StrikerJones/tiers/700/abilities/1/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/44"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/44/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/44/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/SuperMonkey/tiers/500/temple/groups/35/muts/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/45"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Gwendolin/tiers/500/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/46"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/46/global",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/tiers/005/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/47"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/47/self",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/tiers/005/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/48"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/48/self",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/000/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/57"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/57/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/57/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/001/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/58"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/58/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/58/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/020/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/59"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/59/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/59/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/003/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/60"
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/003/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/61"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/61/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/300/abilities/0/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/62"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/62/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/300/abilities/0/supports/4",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/63"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/63/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/300/abilities/0/supports/5",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/64"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/64/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/200/abilities/0/supports/3",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/65"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/65/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/power_towers/MonkeyBoostPro/tiers/tiers/100/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/66"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/66/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/040/abilities/0/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/67"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/67/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/67/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/040/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/68"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/68/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/IceMonkey/tiers/050/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/69"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/69/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/69/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/69/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeyVillage/tiers/050/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/70"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/70/global",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/70/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/70/instant",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/PatFusty/tiers/1400/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/71"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/71/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/71/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/1600/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/72"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/72/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/72/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/1400/abilities/0/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/73"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/73/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/73/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/AdmiralBrickell/tiers/500/abilities/0/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/74"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/74/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/74/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Skywarden/tiers/040/abilities/0/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/75"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/75/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/75/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/DanDMonke/tiers/1000/abilities/2/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/76"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/76/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/76/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/76/instant",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/DanDMonke/tiers/1000/abilities/2/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/77"
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/77/self",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/77/lifespan",
+   "value": 0.0
+  },
+  {
+   "op": "set",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/77/instant",
+   "value": false
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/paragon/tier/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/79"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/Ezili/tiers/1100/supports/0",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/80"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/paragon/tier/supports/1",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/81"
+  },
+  {
+   "op": "copy",
+   "from": "/tower_tiers/MonkeySub/paragon/tier/supports/2",
+   "path": "/tower_tiers/BuffVillage/tiers/500/supports/82"
+  },
+  {
+   "op": "upgrade_patch",
+   "tower": "BuffVillage",
+   "path": 0,
+   "tier": 1,
+   "name": "Quick Buffs",
+   "cost": 3000,
+   "icon": "JungleDrumsUpgradeIcon"
+  },
+  {
+   "op": "upgrade_patch",
+   "tower": "BuffVillage",
+   "path": 0,
+   "tier": 2,
+   "name": "Seeing Buffs",
+   "cost": 6000,
+   "icon": "RadarScannerUpgradeIcon"
+  },
+  {
+   "op": "upgrade_patch",
+   "tower": "BuffVillage",
+   "path": 0,
+   "tier": 3,
+   "name": "Heavy Buffs",
+   "cost": 15000,
+   "icon": "PrimaryExpertiseUpgradeIcon"
+  },
+  {
+   "op": "upgrade_patch",
+   "tower": "BuffVillage",
+   "path": 0,
+   "tier": 4,
+   "name": "Endless Abilities",
+   "cost": 40000,
+   "icon": "CallToArmsUpgradeIcon"
+  },
+  {
+   "op": "upgrade_patch",
+   "tower": "BuffVillage",
+   "path": 0,
+   "tier": 5,
+   "name": "Every Buff",
+   "cost": 100000,
+   "icon": "HomelandDefenseUpgradeIcon"
+  },
+  {
+   "op": "text",
+   "entries": {
+    "BuffVillage": "Buff Village",
+    "Quick Buffs": "Quick Buffs",
+    "Seeing Buffs": "Seeing Buffs",
+    "Heavy Buffs": "Heavy Buffs",
+    "Endless Abilities": "Endless Abilities",
+    "Every Buff": "Every Buff",
+    "BuffVillage Description": "Gives the towers in range more range and pierce. Each upgrade adds another whole group of buffs.",
+    "Quick Buffs Description": "Adds every buff that makes towers attack faster.",
+    "Seeing Buffs Description": "Adds camo detection and the power to pop every Bloon type.",
+    "Heavy Buffs Description": "Adds every damage and bonus damage buff.",
+    "Endless Abilities Description": "The strong buffs of abilities, running all the time.",
+    "Every Buff Description": "Everything else: towers in range have every buff at once."
+   }
+  },
+  {
+   "op": "upgrade_rules",
+   "towers": {
+    "BuffVillage": {
+     "max_paths": 1
+    }
+   }
+  }
+ ]
+}

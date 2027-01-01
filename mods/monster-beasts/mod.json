@@ -1,0 +1,22 @@
+{
+ "api_version": 3,
+ "id": "monster-beasts",
+ "name": "Monster Beasts",
+ "version": "1.0.0",
+ "author": "RustTD6",
+ "description": "Beast Handlers can keep merging past full power, and the beast keeps growing. Works in private co-op. Needs RustTD6 1.0 or newer.",
+ "icon": "icon.png",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ],
+ "content": [
+  {
+   "op": "raise",
+   "tower": "BeastHandler",
+   "field": "limit",
+   "to": 100000,
+   "has": "stun_div"
+  }
+ ]
+}

@@ -1,0 +1,1712 @@
+{
+ "api_version": 1,
+ "id": "ultimate-crosspathing",
+ "name": "Ultimate Crosspathing",
+ "version": "2.3.0",
+ "description": "Towers can take upgrades on all three paths, up to 5-5-5, and combine what the paths do, after doombubbles' BTD6 mod. Upgrades keep their prices. Works in private co-op. Needs RustTD6 0.876 or newer.",
+ "author": "RustTD6 (after doombubbles)",
+ "accent": "purple",
+ "settings": {
+  "scrap_mode": {
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "label": "Bloonscrapper Scrap Mode",
+   "description": "With middle tier 3+ and another path at tier 3+, choose 0 to hold Bloons or 1 to collect scrap. Applies to new games."
+  },
+  "max_tiers": {
+   "min": 7,
+   "max": 15,
+   "step": 1,
+   "default": 15,
+   "label": "Max Tiers",
+   "description": "The most upgrades one tower can have in all three paths together. 15 is a full 5-5-5."
+  }
+ },
+ "content": [
+  {
+   "op": "generate_tiers",
+   "attack_displays": {
+    "SuperMonkeyBeacon": [
+     {
+      "tiers": [
+       "030"
+      ],
+      "first": 0,
+      "count": 1
+     }
+    ],
+    "PortableLakePro": [
+     {
+      "tiers": [
+       "020"
+      ],
+      "first": 0,
+      "count": 1,
+      "source": [
+       "030",
+       1
+      ]
+     },
+     {
+      "tiers": [
+       "020"
+      ],
+      "first": 1,
+      "count": 1,
+      "source": [
+       "030",
+       5
+      ]
+     },
+     {
+      "tiers": [
+       "030"
+      ],
+      "first": 1,
+      "count": 8
+     }
+    ],
+    "DartlingGunner": [
+     {
+      "tiers": [
+       "001"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "002"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "003"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "004"
+      ],
+      "first": 0,
+      "count": 4
+     },
+     {
+      "tiers": [
+       "005",
+       "015",
+       "025",
+       "105",
+       "205"
+      ],
+      "first": 0,
+      "count": 6
+     },
+     {
+      "tiers": [
+       "011"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "012"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "013"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "014"
+      ],
+      "first": 0,
+      "count": 4
+     },
+     {
+      "tiers": [
+       "021"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "022"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "023"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "024"
+      ],
+      "first": 0,
+      "count": 4
+     },
+     {
+      "tiers": [
+       "031"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "032"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "041"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "042"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "101"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "102"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "103"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "104"
+      ],
+      "first": 0,
+      "count": 4
+     },
+     {
+      "tiers": [
+       "201"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "202"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "203"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "204"
+      ],
+      "first": 0,
+      "count": 4
+     },
+     {
+      "tiers": [
+       "301"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "302"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "401"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "402"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "500",
+       "501",
+       "502",
+       "510",
+       "520"
+      ],
+      "first": 0,
+      "count": 1
+     }
+    ],
+    "GlueGunner": [
+     {
+      "tiers": [
+       "050",
+       "051",
+       "052",
+       "150",
+       "250"
+      ],
+      "first": -1,
+      "count": 1
+     }
+    ],
+    "Mermonkey": [
+     {
+      "tiers": [
+       "300",
+       "301",
+       "302",
+       "310",
+       "320"
+      ],
+      "first": 1,
+      "count": 8
+     },
+     {
+      "tiers": [
+       "400",
+       "401",
+       "402",
+       "410",
+       "420"
+      ],
+      "first": 1,
+      "count": 8
+     },
+     {
+      "tiers": [
+       "500",
+       "501",
+       "502",
+       "510",
+       "520"
+      ],
+      "first": 1,
+      "count": 8
+     }
+    ],
+    "MonkeyBuccaneer": [
+     {
+      "tiers": [
+       "005",
+       "015",
+       "025",
+       "105",
+       "205",
+       "400",
+       "401",
+       "402",
+       "410",
+       "420",
+       "500",
+       "501",
+       "502",
+       "510",
+       "520"
+      ],
+      "first": 0,
+      "count": 1
+     }
+    ],
+    "MonkeyVillage": [
+     {
+      "tiers": [
+       "500",
+       "501",
+       "502",
+       "510",
+       "520"
+      ],
+      "first": 1,
+      "count": 1
+     }
+    ],
+    "SuperMonkey": [
+     {
+      "tiers": [
+       "030",
+       "130",
+       "230"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "031",
+       "032"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "040",
+       "042"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "041"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "050",
+       "051",
+       "052",
+       "150",
+       "250"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "140"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "240"
+      ],
+      "first": 0,
+      "count": 2
+     },
+     {
+      "tiers": [
+       "400"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "401"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "402"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "410"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "420"
+      ],
+      "first": 0,
+      "count": 1
+     },
+     {
+      "tiers": [
+       "500",
+       "501",
+       "502",
+       "510",
+       "520"
+      ],
+      "first": 0,
+      "count": 1
+     }
+    ]
+   },
+   "path_priority": {
+    "BananaFarm": [
+     1,
+     2,
+     0
+    ],
+    "BananaFarmerPro": [
+     0,
+     1,
+     2
+    ],
+    "Bloonscrapper": [
+     2,
+     0,
+     1
+    ],
+    "BombShooter": [
+     2,
+     1,
+     0
+    ],
+    "BoomerangMonkey": [
+     1,
+     2,
+     0
+    ],
+    "DartlingGunner": [
+     2,
+     0,
+     1
+    ],
+    "GlueGunner": [
+     2,
+     0,
+     1
+    ],
+    "IceMonkey": [
+     2,
+     0,
+     1
+    ],
+    "Mermonkey": [
+     1,
+     2,
+     0
+    ],
+    "MonkeyBoostPro": [
+     0,
+     1,
+     2
+    ],
+    "MonkeyBuccaneer": [
+     0,
+     1,
+     2
+    ],
+    "PortableLakePro": [
+     0,
+     1,
+     2
+    ],
+    "Skywarden": [
+     0,
+     1,
+     2
+    ],
+    "SniperMonkey": [
+     1,
+     2,
+     0
+    ],
+    "SpikeFactory": [
+     2,
+     1,
+     0
+    ],
+    "SuperMonkey": [
+     0,
+     1,
+     2
+    ],
+    "SuperMonkeyBeacon": [
+     1,
+     2,
+     0
+    ],
+    "TackShooter": [
+     0,
+     1,
+     2
+    ],
+    "TechBotPrime": [
+     2,
+     0,
+     1
+    ],
+    "default": [
+     0,
+     2,
+     1
+    ]
+   },
+   "merge": {
+    "keep": [
+     "display",
+     "is_power_tower",
+     "is_power_pro"
+    ],
+    "keep_containing": [
+     "anim_state",
+     "cycle_anim",
+     "preempt_anim",
+     "end_anim",
+     "offset",
+     "eject",
+     "rate"
+    ],
+    "scale": [
+     "rate"
+    ],
+    "scale_containing": [
+     "pierce",
+     "range"
+    ],
+    "list_keys": [
+     "model_name",
+     "name",
+     "id"
+    ],
+    "left_state_fields": [
+     "portrait",
+     "tsm_theme",
+     "set"
+    ],
+    "new_attacks_reach_range": true,
+    "linked_emission_damage": true,
+    "bitwise_and": [
+     "immune",
+     "cant_hit"
+    ],
+    "prefer_true": [
+     "camo",
+     "detect_camo",
+     "ignore_blockers",
+     "shared_range"
+    ],
+    "shared_abilities": [
+     "Super Monkey Beacon",
+     "Monkey Boost Pro"
+    ],
+    "attacks_reach_tower_range": true
+   },
+   "fixes": [
+    {
+     "towers": [
+      "DartlingGunner"
+     ],
+     "when": [
+      3,
+      3,
+      0
+     ],
+     "below": [
+      4,
+      4,
+      2
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/*/weapons/*/projectile/[damage=1]/damage",
+       "value": 2.0
+      }
+     ]
+    },
+    {
+     "towers": [
+      "DartlingGunner"
+     ],
+     "when": [
+      3,
+      4,
+      0
+     ],
+     "below": [
+      4,
+      5,
+      5
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/*/weapons/*/projectile/[damage=1]/damage",
+       "value": 2.0
+      }
+     ]
+    },
+    {
+     "towers": [
+      "SuperMonkeyBeacon"
+     ],
+     "when": [
+      2,
+      1,
+      2
+     ],
+     "below": [
+      4,
+      2,
+      4
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/0/cooldown",
+       "value": 120
+      }
+     ]
+    },
+    {
+     "towers": [
+      "SpikeFactory"
+     ],
+     "when": [
+      0,
+      4,
+      0
+     ],
+     "actions": [
+      {
+       "do": "copy",
+       "from": "/attacks/0/weapons/0/projectile",
+       "to": "/abilities/0/activate/*/attacks/*/weapons/0/projectile",
+       "keep": [
+        "age_random"
+       ],
+       "remove": [
+        "age_lifespan"
+       ]
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/[name=Supply Drop]/activate/*/one_shot",
+       "value": true
+      },
+      {
+       "do": "set",
+       "path": "/abilities/[name=Bomb Blitz]/activate/*/one_shot",
+       "value": true
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBuccaneer"
+     ],
+     "when": [
+      0,
+      0,
+      2
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/detect_camo",
+       "value": true
+      },
+      {
+       "do": "set",
+       "path": "/attacks/*/camo",
+       "value": true
+      },
+      {
+       "do": "set",
+       "path": "/abilities/*/activate/*/attacks/*/camo",
+       "value": true
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeySub"
+     ],
+     "when": [
+      2,
+      0,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/*/shared_range",
+       "value": true
+      }
+     ]
+    },
+    {
+     "towers": [
+      "BananaFarm"
+     ],
+     "when": [
+      0,
+      0,
+      2
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/bank/auto",
+       "value": true
+      },
+      {
+       "do": "set",
+       "path": "/bank/collect_on_full",
+       "value": true
+      }
+     ]
+    },
+    {
+     "towers": [
+      "SuperMonkey"
+     ],
+     "when": [
+      4,
+      0,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/*/turn_tower",
+       "value": false
+      },
+      {
+       "do": "set",
+       "path": "/attacks/*/face_middle",
+       "value": false
+      }
+     ]
+    },
+    {
+     "towers": [
+      "DartlingGunner"
+     ],
+     "when": [
+      4,
+      0,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/0/weapons/0/projectile/radius",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "keep_first",
+       "path": "/attacks",
+       "where": "/weapons/*/emission/kind",
+       "equals": "Line"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "IceMonkey"
+     ],
+     "actions": [
+      {
+       "do": "set_from",
+       "path": "/zones/0/radius",
+       "from": "/range",
+       "add": 5
+      }
+     ]
+    },
+    {
+     "actions": [
+      {
+       "do": "set",
+       "path": "/**/[retarget]/path",
+       "value": null
+      }
+     ]
+    },
+    {
+     "towers": [
+      "GlueGunner"
+     ],
+     "when": [
+      0,
+      0,
+      3
+     ],
+     "actions": [
+      {
+       "do": "remove",
+       "path": "/**/effect_mods/[id=Glue&reset=true&tags=Moabs|Miniboss]"
+      },
+      {
+       "do": "remove",
+       "path": "/**/exclude_tags/[=Moabs|Bad|Boss|Bfb|Zomg]"
+      },
+      {
+       "do": "set",
+       "path": "/**/cant_moab",
+       "value": false
+      },
+      {
+       "do": "set_max",
+       "path": "/**/effects/[kind=slow|dot|pop_emit|pop_fx|destroy_emit]/lifespan"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "BananaFarm"
+     ],
+     "when": [
+      0,
+      3,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/0/weapons/0/projectile/cash/pickup",
+       "value": null
+      },
+      {
+       "do": "set",
+       "path": "/attacks/0/weapons/0/projectile/arrive",
+       "value": null
+      }
+     ]
+    },
+    {
+     "towers": [
+      "BananaFarm"
+     ],
+     "when": [
+      0,
+      0,
+      3
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/0/weapons/0/projectile/cash/pickup",
+       "value": null
+      },
+      {
+       "do": "set",
+       "path": "/attacks/0/weapons/0/projectile/arrive",
+       "value": null
+      }
+     ]
+    },
+    {
+     "towers": [
+      "BombShooter"
+     ],
+     "when": [
+      0,
+      3,
+      0
+     ],
+     "actions": [
+      {
+       "do": "gather",
+       "from": [
+        "/**/tag_mods/[tag=Moabs]",
+        "/**/tag_mods/[tag=Ceramic]"
+       ],
+       "to": "/**/[pid=Explosion]/tag_mods"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBuccaneer"
+     ],
+     "when": [
+      3,
+      3,
+      0
+     ],
+     "actions": [
+      {
+       "do": "scale",
+       "path": "/attacks/*/weapons/*/rate",
+       "indices": [
+        4,
+        5
+       ],
+       "by": 0.2
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBuccaneer"
+     ],
+     "when": [
+      4,
+      0,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/attacks/*/turn_tower",
+       "value": false
+      },
+      {
+       "do": "set",
+       "path": "/attacks/*/turn_body",
+       "value": false
+      },
+      {
+       "do": "remove",
+       "path": "/attacks/*/weapons/[aim_offset]/emission/arc_off"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBuccaneer"
+     ],
+     "when": [
+      4,
+      4,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/0/activate/[attacks]/attacks/0/rotate",
+       "value": false
+      }
+     ]
+    },
+    {
+     "towers": [
+      "Mermonkey"
+     ],
+     "when": [
+      0,
+      0,
+      4
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/tsm_theme",
+       "value": "MermonkeyTrance"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "Bloonscrapper"
+     ],
+     "when": [
+      0,
+      0,
+      3
+     ],
+     "actions": [
+      {
+       "do": "rebase_attack",
+       "source": "AttackModel_Attack_",
+       "target": "AttackAirUnitModel_AttackAirUnit_",
+       "base_path": 2,
+       "cross_limit": 2,
+       "copy_changed": "/**/scrapper_add/ignore"
+      },
+      {
+       "do": "rebase_attack",
+       "source": "AttackModel_MoabCloseAttack_",
+       "target": "AttackAirUnitModel_MoabCloseAttackAirUnit_",
+       "base_path": 2,
+       "cross_limit": 2,
+       "copy_changed": "/**/scrapper_add/ignore"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "Bloonscrapper"
+     ],
+     "when": [
+      4,
+      0,
+      0
+     ],
+     "below": [
+      6,
+      3,
+      6
+     ],
+     "actions": [
+      {
+       "do": "copy",
+       "from": "/scrapper/moabs_block",
+       "to": "/scrapper/moabs_block",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/max_shred_time",
+       "to": "/scrapper/max_shred_time",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/max_shred_frames",
+       "to": "/scrapper/max_shred_frames",
+       "from_tier": "{0}00"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "Bloonscrapper"
+     ],
+     "when": [
+      0,
+      3,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/scrapper/scrap_mode",
+       "value": true
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/round_cash",
+       "to": "/scrapper/round_cash",
+       "from_tier": "0{1}0"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/round_cash_value",
+       "to": "/scrapper/round_cash_value",
+       "from_tier": "0{1}0"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/overfill",
+       "to": "/scrapper/overfill",
+       "from_tier": "0{1}0"
+      },
+      {
+       "do": "set_from",
+       "path": "/scrapper/capacity",
+       "from": "/scrapper/capacity",
+       "from_tier": "0{1}0",
+       "times": [
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "copy",
+       "from": "/**/scrapper_add",
+       "to": "/**/[scrapper_add]/scrapper_add",
+       "from_tier": "0{1}0",
+       "keep": [
+        "pass"
+       ]
+      },
+      {
+       "do": "set",
+       "path": "/**/scrapper_add/scrap_mode",
+       "value": true
+      },
+      {
+       "do": "copy",
+       "from": "/tsm_theme",
+       "to": "/tsm_theme",
+       "from_tier": "00{2}"
+      },
+      {
+       "do": "copy",
+       "from": "/tsm_theme",
+       "to": "/tsm_theme",
+       "from_tier": "0{1}0",
+       "unless_same_in": "000"
+      }
+     ]
+    },
+    {
+     "towers": [
+      "Bloonscrapper"
+     ],
+     "if_zero": {
+      "$setting": "scrap_mode"
+     },
+     "when": [
+      3,
+      3,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/scrapper/scrap_mode",
+       "value": false
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/round_cash",
+       "to": "/scrapper/round_cash",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/round_cash_value",
+       "to": "/scrapper/round_cash_value",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/overfill",
+       "to": "/scrapper/overfill",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "set_from",
+       "path": "/scrapper/capacity",
+       "from": "/scrapper/capacity",
+       "from_tier": "{0}00",
+       "times": [
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "copy",
+       "from": "/**/scrapper_add",
+       "to": "/**/[scrapper_add]/scrapper_add",
+       "from_tier": "{0}00",
+       "keep": [
+        "pass"
+       ]
+      },
+      {
+       "do": "set",
+       "path": "/**/scrapper_add/scrap_mode",
+       "value": false
+      },
+      {
+       "do": "copy",
+       "from": "/tsm_theme",
+       "to": "/tsm_theme",
+       "from_tier": "00{2}"
+      },
+      {
+       "do": "copy",
+       "from": "/tsm_theme",
+       "to": "/tsm_theme",
+       "from_tier": "{0}00",
+       "unless_same_in": "000"
+      },
+      {
+       "do": "set",
+       "path": "/abilities/[model=AbilityModel_ScrapCashAbility]/loan",
+       "value": {
+        "amount": 0.0,
+        "rate": 0.0
+       }
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/[model=AbilityModel_ScrapCashAbility]/loan/amount",
+       "from": "/scrapper/capacity",
+       "from_tier": "0{1}0",
+       "times": [
+        {
+         "tier": "0{1}0",
+         "path": "/scrapper/round_cash_value"
+        },
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/**/scrap_proj/preloaded",
+       "from": "/scrapper/capacity",
+       "from_tier": "0{1}0",
+       "times": [
+        {
+         "tier": "0{1}0",
+         "path": "/scrapper/round_cash_value"
+        },
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/**/scrap_proj/max_scale",
+       "from": "/abilities/**/scrap_proj/max_scale",
+       "from_tier": "0{1}0",
+       "add": -1
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/**/scrap_proj/max_scale",
+       "from": "/abilities/**/scrap_proj/max_scale",
+       "times": [
+        {
+         "tier": "{0}00",
+         "path": "/scrapper/capacity"
+        },
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        },
+        {
+         "tier": "0{1}0",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "add": 1
+      }
+     ]
+    },
+    {
+     "towers": [
+      "Bloonscrapper"
+     ],
+     "if_zero": {
+      "$setting": "scrap_mode"
+     },
+     "when": [
+      0,
+      3,
+      3
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/scrapper/scrap_mode",
+       "value": false
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/round_cash",
+       "to": "/scrapper/round_cash",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/round_cash_value",
+       "to": "/scrapper/round_cash_value",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "copy",
+       "from": "/scrapper/overfill",
+       "to": "/scrapper/overfill",
+       "from_tier": "{0}00"
+      },
+      {
+       "do": "set_from",
+       "path": "/scrapper/capacity",
+       "from": "/scrapper/capacity",
+       "from_tier": "{0}00",
+       "times": [
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "copy",
+       "from": "/**/scrapper_add",
+       "to": "/**/[scrapper_add]/scrapper_add",
+       "from_tier": "{0}00",
+       "keep": [
+        "pass"
+       ]
+      },
+      {
+       "do": "set",
+       "path": "/**/scrapper_add/scrap_mode",
+       "value": false
+      },
+      {
+       "do": "copy",
+       "from": "/tsm_theme",
+       "to": "/tsm_theme",
+       "from_tier": "00{2}"
+      },
+      {
+       "do": "copy",
+       "from": "/tsm_theme",
+       "to": "/tsm_theme",
+       "from_tier": "{0}00",
+       "unless_same_in": "000"
+      },
+      {
+       "do": "set",
+       "path": "/abilities/[model=AbilityModel_ScrapCashAbility]/loan",
+       "value": {
+        "amount": 0.0,
+        "rate": 0.0
+       }
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/[model=AbilityModel_ScrapCashAbility]/loan/amount",
+       "from": "/scrapper/capacity",
+       "from_tier": "0{1}0",
+       "times": [
+        {
+         "tier": "0{1}0",
+         "path": "/scrapper/round_cash_value"
+        },
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/**/scrap_proj/preloaded",
+       "from": "/scrapper/capacity",
+       "from_tier": "0{1}0",
+       "times": [
+        {
+         "tier": "0{1}0",
+         "path": "/scrapper/round_cash_value"
+        },
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        }
+       ]
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/**/scrap_proj/max_scale",
+       "from": "/abilities/**/scrap_proj/max_scale",
+       "from_tier": "0{1}0",
+       "add": -1
+      },
+      {
+       "do": "set_from",
+       "path": "/abilities/**/scrap_proj/max_scale",
+       "from": "/abilities/**/scrap_proj/max_scale",
+       "times": [
+        {
+         "tier": "{0}00",
+         "path": "/scrapper/capacity"
+        },
+        {
+         "tier": "00{2}",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "divide": [
+        {
+         "tier": "000",
+         "path": "/scrapper/capacity"
+        },
+        {
+         "tier": "0{1}0",
+         "path": "/scrapper/capacity"
+        }
+       ],
+       "add": 1
+      }
+     ],
+     "below": [
+      3,
+      6,
+      6
+     ]
+    },
+    {
+     "towers": [
+      "SuperMonkeyBeacon"
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/*/activate/[attacks]/lifespan",
+       "value": 0
+      },
+      {
+       "do": "set",
+       "path": "/**/weapons/[name~=FollowUp]/custom_start",
+       "value": 2
+      },
+      {
+       "do": "set",
+       "path": "/**/weapons/[name~=Third]/custom_start",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "towers": [
+      "SuperMonkeyBeacon"
+     ],
+     "when": [
+      2,
+      0,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/*/activate/[attacks]/lifespan",
+       "value": 2.05
+      }
+     ]
+    },
+    {
+     "towers": [
+      "SuperMonkeyBeacon"
+     ],
+     "when": [
+      3,
+      0,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/*/activate/[attacks]/lifespan",
+       "value": 3.05
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBoostPro"
+     ],
+     "when": [
+      0,
+      1,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/0/cooldown",
+       "value": 60
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBoostPro"
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/0/**/supports/[kind=rate|range|camo|walls|spread]/lifespan",
+       "value": 15
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBoostPro"
+     ],
+     "when": [
+      0,
+      2,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/0/**/supports/[kind=rate|range|camo|walls|spread]/lifespan",
+       "value": 20
+      }
+     ]
+    },
+    {
+     "towers": [
+      "MonkeyBoostPro"
+     ],
+     "when": [
+      0,
+      3,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/abilities/0/**/supports/[kind=rate|range|camo|walls|spread]/lifespan",
+       "value": 30
+      }
+     ]
+    },
+    {
+     "towers": [
+      "TechBotPrime"
+     ],
+     "when": [
+      0,
+      2,
+      0
+     ],
+     "actions": [
+      {
+       "do": "set",
+       "path": "/**/tech_link/in_radius",
+       "value": true
+      }
+     ]
+    },
+    {
+     "towers": [
+      "TechBotPrime"
+     ],
+     "when": [
+      0,
+      0,
+      1
+     ],
+     "actions": [
+      {
+       "do": "remove",
+       "path": "/attacks/0"
+      },
+      {
+       "do": "remove",
+       "path": "/abilities/[model~=AmbushTechAbility]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "upgrade_rules",
+   "max_paths": 3,
+   "max_above": 3,
+   "max_total": {
+    "$setting": "max_tiers"
+   },
+   "power_pro": {
+    "max_total": 9
+   },
+   "towers": {
+    "BeastHandler": {
+     "max_paths": 2
+    }
+   }
+  }
+ ],
+ "icon": "icon.png",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ]
+}

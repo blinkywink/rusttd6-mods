@@ -1,0 +1,22 @@
+{
+ "api_version": 3,
+ "id": "lasting-brews",
+ "name": "Lasting Brews",
+ "version": "1.0.0",
+ "author": "RustTD6",
+ "description": "Every Alchemist brew thrown at a tower stays for good and adds to the ones before, up to 100. Works in private co-op. Needs RustTD6 1.0 or newer.",
+ "icon": "icon.png",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ],
+ "content": [
+  {
+   "op": "raise",
+   "tower": "Alchemist",
+   "field": "stack",
+   "to": 100,
+   "has": "replaces"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "api_version": 1,
+ "id": "practice-start",
+ "name": "Practice Start",
+ "version": "1.0.0",
+ "description": "Choose how much cash and how many lives a new Sandbox starts with. Single player only. Needs RustTD6 0.876 or newer.",
+ "on_new_sandbox": {
+  "starting_cash": 100000,
+  "starting_lives": 200
+ },
+ "settings": {
+  "starting_cash": {
+   "min": 0,
+   "max": 1000000,
+   "step": 10000
+  },
+  "starting_lives": {
+   "min": 1,
+   "max": 1000,
+   "step": 1
+  }
+ },
+ "icon": "icon.png",
+ "author": "RustTD6",
+ "gallery": [
+  "gallery/1.png",
+  "gallery/2.png"
+ ]
+}
