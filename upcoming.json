@@ -34,7 +34,7 @@
     },
     {
       "id": "buff-village",
-      "name": "Buff Village",
+      "name": "The Ultimate Village",
       "version": "1.0.0",
       "api_version": 3,
       "description": "A new Village that gives the towers around it more of the game's buffs with every upgrade, up to all of them.",
@@ -106,7 +106,7 @@
     },
     {
       "id": "lasting-brews",
-      "name": "Lasting Brews",
+      "name": "Permanent Potions",
       "version": "1.0.0",
       "api_version": 3,
       "description": "Every Alchemist brew on a tower stays for good and stacks, up to 100 times.",
@@ -142,7 +142,7 @@
     },
     {
       "id": "monster-beasts",
-      "name": "Monster Beasts",
+      "name": "Beast Handler Unlimited",
       "version": "1.0.0",
       "api_version": 3,
       "description": "Beast Handlers can keep merging past full power, and the beast keeps growing.",
