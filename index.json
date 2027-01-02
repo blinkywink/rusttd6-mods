@@ -42,45 +42,6 @@
       "credit": "Inspired by doombubbles' crosspathing mod for BTD6."
     },
     {
-      "id": "practice-start",
-      "name": "Practice Start",
-      "version": "1.0.0",
-      "api_version": 1,
-      "description": "Choose how much cash and how many lives a new Sandbox starts with.",
-      "author": "RustTD6",
-      "needs": "0.876",
-      "coop": false,
-      "folder": "practice-start",
-      "download": "https://github.com/blinkywink/rusttd6-mods/releases/download/practice-start-v1.0.0/practice-start-1.0.0.zip",
-      "size": 1078193,
-      "sha256": "b274906453d2a0a163accb1008101eb9f6ec57530e57e71159100b9939031b7a",
-      "tags": [
-        "sandbox"
-      ],
-      "icon": {
-        "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/icon.png",
-        "size": 39785,
-        "sha256": "432575b9ff9fd37db996b12e21640d430fd5f7ade84ae157400771512af460dc"
-      },
-      "gallery": [
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/gallery/1.png",
-          "size": 82558,
-          "sha256": "3d1d7b744be2de8ef1b7d9d02d165820774acd00af6cd2e392d08e884a61bff1"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/gallery/2.png",
-          "size": 499700,
-          "sha256": "2cb6aa15b21ac92b9223bbd9ef00c50a5854dc6cda26611d59abb784fd215b7e"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/blinkywink/rusttd6-mods/main/mods/practice-start/gallery/3.png",
-          "size": 455290,
-          "sha256": "676a54fb13a2780b5fc3c7284e121777556aae65e2169e39c70abd0647a7a22e"
-        }
-      ]
-    },
-    {
       "id": "night-theme",
       "name": "Night Theme",
       "version": "1.0.0",
